@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dave Smith Tetra en el navegador</title>
+<meta name="description" content="Dos aplicaciones web para el sintetizador Dave Smith Tetra: una para programar sonidos y otra para tocar en vivo.">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-content:center;padding:32px 20px;background:#070707;color:#ece7da;font:17px/1.5 'Segoe UI',system-ui,sans-serif}
+main{max-width:860px}
+h1{margin:0 0 8px;font-size:clamp(28px,5vw,42px);line-height:1.15}
+h2{margin:0 0 6px;font-size:23px;color:#6dff8e}
+p{margin:0 0 12px;color:#c9c3b4}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:26px 0}
+.app{display:block;padding:22px 24px;border-radius:8px;text-decoration:none;background:linear-gradient(#2a2a2c,#161617);border:1px solid #000;box-shadow:0 0 0 1px #ffffff26,inset 0 1px 0 #ffffff30}
+.app:hover{background:linear-gradient(#36363a,#1c1c1e)}
+.app p{margin:0}
+a{color:#6dff8e}
+:focus-visible{outline:2px solid #6dff8e;outline-offset:3px}
+small{color:#b3ada0;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<h1>Dave Smith Tetra en el navegador</h1>
+<p>Conecte el Tetra por USB y abra una de las dos aplicaciones en Chrome o Edge de escritorio.</p>
+<div class="apps">
+<a class="app" href="editor-tetra.html"><h2>Programar</h2><p>Crear y editar sonidos con calma, ver qué se está moviendo y ordenar la biblioteca.</p></a>
+<a class="app" href="tetra-en-vivo.html"><h2>En vivo</h2><p>Las perillas en una sola pantalla y ocho escenas para cambiar de sonido mientras toca.</p></a>
+</div>
+<p><small>Use una a la vez. <a href="https://github.com/tomascenfo/dave-smith-tetra">Código, guía de uso y antecedentes</a>. Proyecto independiente, sin relación con Sequential ni SoundTower.</small></p>
+</main>
+</body>
+</html>
